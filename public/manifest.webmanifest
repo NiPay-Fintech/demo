@@ -1,0 +1,9 @@
+{
+  "name": "NiPay Demo",
+  "short_name": "NiPay",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F4F7F2",
+  "theme_color": "#0B2A1C",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
