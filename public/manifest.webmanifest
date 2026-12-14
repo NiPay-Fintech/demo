@@ -1,9 +1,17 @@
 {
+  "id": "/",
   "name": "NiPay Demo",
   "short_name": "NiPay",
-  "start_url": "./",
+  "description": "NiPay demo: restock credit for Rwandan shops, repaid from sales. Made-up figures.",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#F4F7F2",
+  "orientation": "portrait",
+  "background_color": "#0B2A1C",
   "theme_color": "#0B2A1C",
-  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
 }

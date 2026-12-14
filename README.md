@@ -17,6 +17,13 @@ It shows a shop's pay code, restock credit that covers the gap when the shop pay
 
 Phones that open a shop link follow the presenter's screen every 3 seconds.
 
+## Install on a phone (free, no app store)
+
+- **Android (Chrome):** open https://nipay-demo.vercel.app, then tap ⋮ → **Install app** (or **Add to Home screen**).
+- **iPhone (Safari):** open the link, tap Share → **Add to Home Screen**.
+
+After the first visit, the app opens even without internet. Saving shops to the cloud still needs a connection.
+
 ## The rules it runs on
 
 They come from the NiPay Master Document (December 2026) and live in `src/engine/rules.ts`:
